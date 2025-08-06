@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import '../models/todo_item.dart';
-import '../utils/constants.dart';
+import '../../data-access/models/todo_item.dart';
+import '../../core/utils/constants.dart';
 
 class TodoCard extends StatelessWidget {
   final TodoItem todo;
